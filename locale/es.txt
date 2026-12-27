@@ -1,0 +1,372 @@
+#: locale=es
+
+## Action
+
+### Text to Speech
+TextToSpeechBehaviour_B5B328B9_A552_8C9C_4173_E18CCF643908.text = Click on this structure to find out more
+
+### URL
+PopupWebFrameBehaviour_B19C8378_A4E6_CED8_41E0_7E387009A446.url = //www.youtube.com/embed/MPgOmV1NZCc
+PopupWebFrameBehaviour_BE449022_AD24_7F49_41E1_B356BA379BC5.url = //www.youtube.com/embed/sbMaY_Cfz9Q
+PopupWebFrameBehaviour_BF618478_AD24_67B9_41E1_46A88C991ED1.url = //www.youtube.com/embed/tsl0Opy8bic?si=Yo4dgiFStw3cpSpY
+PopupWebFrameBehaviour_BE5C90F0_AD3D_A0CA_41E0_07CAD9F6C99D.url = //www.youtube.com/embed/zR2dnneSbnw
+
+## E-Learning
+
+### Answer
+questionOption_B68DE7D3_A55E_84EC_41D4_C0E6262C3C2E.text = A farmer
+questionOption_B6EE5E17_A55E_8794_41D1_BE18E4F250CA.text = A fisherman
+questionOption_BAB2D55B_A8AE_3DB8_41D8_9BA4515FC6FC.text = Altars
+questionOption_AB167A88_B318_7BB5_41E4_2E0B1898F867.text = Altars for offerings
+questionOption_BAB9A173_A8AE_3588_41DE_3F2D26149D2B.text = Beds
+questionOption_A7441E1A_B2E9_BAD5_41DF_EF5FF9195CE7.text = Boats only, since the city had no gates
+questionOption_BC93EBA2_A8E1_F488_41E4_460202D56FB3.text = Bright Colorful Paint
+questionOption_BDA9809B_A8A2_34B8_41CB_5BCC6AD3A33D.text = Builders used magic stone
+questionOption_BD6DB9C9_A8EE_3498_41DC_8B80E32B9496.text = Catch more fish
+questionOption_B0DE770B_A8E3_FD98_41B0_9143E5936386.text = Circle, so wind swirls around it
+questionOption_B17D026F_A45E_1569_41C6_4FD590FE9D1F.text = Crypt
+questionOption_BD7DC3CC_A8EE_3498_41E3_1D1879874A97.text = Find the safe opening in the reef
+questionOption_A738B255_B2E9_AB5F_41D6_BA06391853E5.text = Four narrow paths by land and one by sea
+questionOption_BCEDADF6_A8E1_CC88_41C5_084716EC0FC1.text = Gold
+questionOption_BE13424F_A8AE_3798_41E3_52C91922D7C6.text = Gold mines nearby
+questionOption_AB45C4F3_A4A1_4BE8_41B4_6337928D0671.text = Green and Hawksbill
+questionOption_AB68DEC1_B318_9BB6_41D9_3C0A424AD263.text = Houses for children
+questionOption_B14B5C05_A8AE_3388_41E4_07EA1C39F626.text = It had the biggest army
+questionOption_BE6C0795_A8AE_3C88_41C1_FE3F7AC39B79.text = It was a busy trading port
+questionOption_B42E26C4_A4A3_7628_41D0_E903FA499B03.text = Leatherback and Ridley
+questionOption_B1C4C22D_A45E_74E9_41D3_EDEAEDF976EC.text = Lighthouse
+questionOption_ABD73FD4_A4A1_7628_417B_DC3103F3DA9C.text = Loggerhead and White Turtle
+questionOption_B0F270CF_A8E3_D498_41DC_A2826E507C7E.text = Long rectangle
+questionOption_B0CF8107_A45E_1499_41AD_130FABC1E928.text = Market
+questionOption_BC8632F9_A8E1_F478_4194_2955F4F41DA0.text = Mirrors
+questionOption_AB0B36E3_B318_6B7B_41D1_7C4DB924F7B7.text = Models for builders
+questionOption_B685BCAA_A55E_84BC_41A4_18C502F639C6.text = Nobody, it was a storehouse
+questionOption_A75DD9BD_B2E9_B9CF_41C8_46EA295B93DA.text = One wide road from the beach
+questionOption_A47E1617_B378_AADB_41DB_24222519CF05.text = Only children were allowed inside
+questionOption_B18BD690_A8AE_FC89_41E2_DDCA6D918984.text = Only one safe opening led to shore
+questionOption_B3902F6F_A8AE_4D98_4191_6B400F0221ED.text = Prices got too high and visitors felt taken advantage of
+questionOption_BD76D9F2_A8A2_3488_41E0_A0CD2B19B99B.text = Rain, salt, and roots wear exposed parts fastest
+questionOption_B1357204_A45E_349F_41BC_611F22B7046E.text = School
+questionOption_BD1A8DD3_A8EE_4C88_41E4_E58A36321DC3.text = See storms coming
+questionOption_B1B0297A_A8AE_D478_41E4_16EFC58CCC5D.text = Sharks guarded it
+questionOption_BD16F1FD_A8EE_547B_41D6_BF06C0438DEB.text = Signal other cities
+questionOption_B401D0DB_A4A3_4BD8_41B1_0DA6F5A64BF5.text = Snapping Turtle and Box Turtle
+questionOption_B0E78C71_A8E3_F388_41C9_B513FE445FD1.text = Square with four corners
+questionOption_BA8EC93C_A8AE_35F8_41E5_1086FF0DBB18.text = Storage
+questionOption_AB7F32FF_B318_6B4B_41A1_E66292404C3A.text = Storage for cacao
+questionOption_B95D2BFB_A8AE_D478_41C5_4209909B4165.text = Tables
+questionOption_B6F63329_A55E_9DBC_4196_6D92290BD5F2.text = The Great Lord, ruler of Tulum
+questionOption_A474123F_B378_AACB_41E1_05479FD99F3D.text = The Maya ran out of stone
+questionOption_B39A6B5A_A8AE_35B9_41DF_5883829047CB.text = The ruins closed forever
+questionOption_B3C3963D_A8AE_3FF8_41C4_C7038F0099EB.text = The sea disappeared
+questionOption_BD7C2DC9_A8A2_4C98_41E4_8E9F3C69A7A2.text = The sea floods them daily
+questionOption_B1A7EE7E_A8AE_CC78_41B6_107D732CAFA1.text = The water was too shallow everywhere
+questionOption_A46939FF_B378_994B_41C1_7DBC7E48FF22.text = To keep the ocean out
+questionOption_A41CBDB8_B378_B9D5_41E6_3AEA1EE74A49.text = To slow people down so guards could watch who entered
+questionOption_BD80E59C_A8A2_3CB8_41D5_A7D143906B12.text = Tourists knock them down
+questionOption_BE7EF092_A8A1_D488_41D1_5907BA17E992.text = Tourists paid to visit
+questionOption_B08EE5B0_A8E3_DC88_41C5_E4E12AA38F8F.text = Triangle pointing to sea
+questionOption_A72F76B1_B2E9_ABD7_41E5_10D493E81B01.text = Tunnels under the wall
+questionOption_B3967423_A8AE_5388_41E2_459A630805AA.text = Turtles blocked the beach
+questionOption_B1913255_A8AE_F788_41D6_1ED2EE59260F.text = Waves pushed canoes backward
+questionOption_BC8966F2_A8E1_FC88_41E4_A501017433CD.text = Wood
+
+### Question
+question_B2617EB2_A45A_2DFB_41C8_70D19CB876C4.title = Bones were found in La Casa del Cenote. What else may this house have been used as?
+question_BD587BEC_A8EE_F498_41A6_A90A05A6DDFE.title = El Castillo's sea-facing windows may have helped Maya trading canoes do what?
+question_BC34FC59_A8E6_F3B8_41E1_2C054551D922.title = Long ago, these gray stone buildings were covered in what?
+question_B19D7A59_A8E2_77B8_41E1_DBE46058676B.title = The Temple of the Wind God is unusual because from above, it's shaped like a…
+question_A4882CE5_B367_BF7F_41D7_3DF47B20073A.title = The miniature temples were too small for people to enter. What were they?
+question_A7F2A015_B2E8_66DF_41E5_8AD47B36607C.title = The most important buildings in Tulum could only be reached by…
+question_B8687F53_A8A6_4D88_41D4_022D98188CDC.title = The stone benches inside the Palace were used as seats and probably as what?
+question_BE0015C4_A8AE_5C88_41A4_C4555DE81204.title = What made Tulum rich and important?
+question_AB3BA5E2_A4A1_75E8_41DC_C62EBD8AFB08.title = Which two species of sea turtles come here to lay their eggs?
+question_B783FFC9_A55D_84FC_41D1_E6B3973C5940.title = Who lived in this huge stone house?
+question_B242FCE9_A8A1_CC98_41CE_1D7DBB0BFD73.title = Why did many visitors stop coming to Tulum in recent years? \
+ \
+ \
+Photo credit: Chacho Rivera Youtube Channel
+question_BC3ED3D8_A8A6_34B8_41D4_F39434BCD103.title = Why do some parts crumble while others still stand?
+question_BE3EA8C9_A8A1_D498_41DE_0EF5025F9578.title = Why was the reef dangerous for Maya canoes?
+question_A59B8843_B368_66BB_41C9_15FACC1DD4A2.title = Why were the paths into Tulum so narrow?
+
+### Question Screen
+quizQuestion_B850CD4E_A0E2_D253_41E0_7C7A2DDF4AF7.ok = OK
+
+### Report Screen
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.title = - SCORE -
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.completion = Completed
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.questionsCorrect = Correct
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.downloadCSV = Download .csv
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.questionsIncorrect = Incorrect
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.items = Items Found
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.questions = Questions
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.repeat = Repeat
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.submitToLMS = Submit
+quizScore_B856AD4F_A0E2_D251_41E3_C31A4F4B2DB0.elapsedTime = Time
+
+### Score Name
+score2.label = Placards Found
+score1.label = Score 1
+
+### Timeout Screen
+quizTimeout_B851DD4E_A0E2_D253_41E2_37C23690AC40.title = - TIMEOUT -
+quizTimeout_B851DD4E_A0E2_D253_41E2_37C23690AC40.repeat = Repeat
+quizTimeout_B851DD4E_A0E2_D253_41E2_37C23690AC40.score = View Score
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_8F6E1718_9E83_515D_41C7_1B63E8F7505E.text = Claim Your Score
+HotspotPanoramaOverlayTextImage_AACA1703_A532_856C_41E3_D3057E0909EA.text = Click on this structure to find out more
+HotspotPanoramaOverlayTextImage_A788B86B_B3AD_BBF7_41D6_89F9451C0A44.text = Need a hint?
+HotspotPanoramaOverlayTextImage_A589028F_B3AA_8F4F_41E2_DFF7C68DDDBA.text = Need a hint?
+HotspotPanoramaOverlayTextImage_A5C759C3_B3DD_9D37_41E5_5A8FB6897E5B.text = Need a hint?
+HotspotPanoramaOverlayTextImage_A419F493_B3F5_8B57_41DF_52F9F651C8A8.text = Need a hint?
+HotspotPanoramaOverlayTextImage_A5CE7E14_B3D6_B751_41DA_E9E5851FF409.text = Need a hint?
+HotspotPanoramaOverlayTextImage_AB8C5574_B3EA_95D1_41DB_1EBE730948EB.text = Need a hint?
+HotspotPanoramaOverlayTextImage_A1794AA8_B3AA_9F71_41E4_71CC76547265.text = Need a hint?
+HotspotPanoramaOverlayTextImage_AB8D6BF2_B3FA_FCD1_41C4_F0BEAE4630A1.text = Need a hint?
+HotspotPanoramaOverlayTextImage_AB05B7DD_B3EB_94D3_41CE_D4581364E417.text = Need a hint?
+HotspotPanoramaOverlayTextImage_AA8EA6CF_B3D6_74CF_4195_01378E4DEAF1.text = Need a hint?
+HotspotPanoramaOverlayTextImage_A9AC21FE_B3DD_8CD1_41E4_97486E84209B.text = Need a hint?
+HotspotPanoramaOverlayTextImage_A95ECD8C_B3AE_F532_41E3_222C26EE5CF8.text = Need a hint?
+HotspotPanoramaOverlayTextImage_AA4DB38B_B3D5_8D37_41DC_EE0485B656E8.text = Need a hint?
+HotspotPanoramaOverlayTextImage_BD3C099C_A8BE_34B8_41E2_7C86148E60B5.text = So How does a building get like this over time?
+HotspotPanoramaOverlayTextImage_A6D4AA1C_B369_9ACD_41D6_EE9A4CA4340F.text = The Way Out Is Near
+
+### Tooltip
+HotspotPanoramaOverlayArea_B033454B_A45A_3CA9_41A2_231D02CC62F8.toolTip = Click here to activate the popup question
+HotspotPanoramaOverlayArea_AB96865A_B328_6B55_41E3_DA3720A23164.toolTip = Click to see what badge you earned
+HotspotPanoramaOverlayArea_B90134DB_AD64_60FF_41BC_D86DC8A6A3BE.toolTip = How to watch in 360
+HotspotPanoramaOverlayArea_BD962631_AD2B_A34B_41C5_1BFD0E25D303.toolTip = Snorkel With Me
+
+## Media
+
+### Audio
+audiores_A935FCDB_B455_94D7_41D0_3876D6BEBC63.url = media/audio_A2771B50_B3B5_9DD1_41E6_0486BDE4732C_en.mp3
+audiores_A19B993E_B2E8_E6CD_41E4_6F13E62A5CF3.url = media/audio_A3A8E185_B2F8_69BF_41E0_D7E4A16D4326_en.mp3
+audiores_A93D228F_B455_8F4F_41BF_891533ECABBF.url = media/audio_A47D64CF_B3F7_B4CF_41B4_12FAAD9364F9_en.mp3
+audiores_AA8B9512_B328_6ED5_41E1_71DCC8A430A9.url = media/audio_A48CC812_B318_66D5_41E1_F685B0BA5449_en.mp3
+audiores_A93EA38F_B455_8D4F_41D3_93E1F562D83D.url = media/audio_A49EA289_B3FD_8F33_41DB_BA11F2681268_en.mp3
+audiores_A41A76B5_B378_ABDF_4170_E55C2805C39B.url = media/audio_A557E236_B368_AADD_41D8_FDF061226B9E_en.mp3
+audiores_A93B815D_B455_8DD3_41BF_A44B9E0C12BA.url = media/audio_A5AB9586_B3EF_B531_41A7_91F06E545DF6_en.mp3
+audiores_A93AC059_B455_8BD3_41DF_385A2B668475.url = media/audio_A650ED8F_B3DA_754F_41E5_976C99D7796D_en.mp3
+audiores_A9380E7C_B455_97D1_41E5_F770B8F7A592.url = media/audio_A73421ED_B3AA_8CF3_41B7_8D39350FE16C_en.mp3
+audiores_A939CF7C_B455_95D1_41DF_80965E4B0C28.url = media/audio_A785D569_B3DA_F5F3_41A3_F562F57CEE1C_en.mp3
+audiores_A945D8B3_B456_7B57_41E0_E61B899CD56D.url = media/audio_A918CD05_B3AA_7533_41D9_7C3FD135A04A_en.mp3
+audiores_A9483ADF_B456_7CCF_41D4_D853B1436ABB.url = media/audio_A93E30E6_B3AB_8CF1_41E4_AAA74CDA8864_en.mp3
+audiores_A94447B4_B456_7551_41BC_3B0C58785340.url = media/audio_AA75D48F_B3DA_8B4F_41A6_C4D220045BB1_en.mp3
+audiores_A94286B5_B456_7753_41E5_51C5F49C75A9.url = media/audio_AB503F65_B3DB_95F3_41E0_47B4479BB294_en.mp3
+audiores_AA896710_B328_6AD5_41D4_EEC2CA9F4923.url = media/audio_AB8603CB_B328_A94B_41E2_866D3936140D_en.mp3
+audiores_A93F948C_B455_8B31_41D7_EDE120E28341.url = media/audio_ABD365CC_B3F5_9531_41D8_74E5B8D4B135_en.mp3
+audiores_A9414573_B456_75D7_41D5_A1D4201B8765.url = media/audio_ABEFFA09_B3EA_FF33_41C2_95DB77949410_en.mp3
+audiores_A94779BF_B456_7D4F_41E0_534EA5CF938D.url = media/audio_AFE72009_B3AB_8B33_41E1_406CA1CD0018_en.mp3
+audiores_B3C5EE67_A8DE_CF88_41B6_B336C4587BE0.url = media/audio_B05220FA_A8E2_D478_41C6_8F4D87369156_en.mp3
+audiores_B0240673_A572_87AC_41D4_9321B58B9D31.url = media/audio_B0EB1740_A572_85EC_41B4_B8ABBC698730_en.mp3
+audiores_B19425A0_A8A6_3C88_41E1_59E65C5E8D49.url = media/audio_B108481A_A8A1_D3B8_41D2_8E1C0E0F951C_en.mp3
+audiores_B19AC347_A8A6_3597_41D9_4AAC8A9434F1.url = media/audio_B189D736_A8AE_7D88_41C9_404F37DC3F3D_en.mp3
+audiores_BE49DA73_AD24_A3CF_41B3_F3B037D2AFA1.url = media/audio_B2AAF0D5_A8A3_D488_41E1_15E428D102D9_en.mp3
+audiores_B3C7F16B_A8DE_D598_41B3_8BE117F7CD1C.url = media/audio_B3330D0B_A8E1_CD98_41BA_A91475917610_en.mp3
+audiores_B572B63F_A44A_7CE9_41DC_7AB4A5929358.url = media/audio_B4B269DC_A436_37AF_41E3_D32A46088580_en.mp3
+audiores_B4D91B0F_A553_8D74_41E1_7DBA39D7BD17.url = media/audio_B5AC2EFD_A536_8494_41AB_2690E878556C_en.mp3
+audiores_B6D58682_A476_1D9B_41C5_F7EF77FD5C84.url = media/audio_B6ABB0E5_A476_3599_41D4_A3085A9AFF26_en.mp3
+audiores_B647DAF0_A4A3_5FE8_41C5_C3836CB2F4FC.url = media/audio_B78E7EBD_A4A6_D658_41D8_47551FF2FF1F_en.mp3
+audiores_B89653CB_AD6D_A0DF_41CA_FA160C51103A.url = media/audio_B9B8F6EE_AD64_60D9_41DD_C6CE7F1F2355_en.mp3
+audiores_BD267142_A8AE_3588_41DC_B905A9C2E560.url = media/audio_BC23BD3D_A8A2_CDF8_41A5_0F8B623B34AF_en.mp3
+audiores_BD219B99_A8AE_D4B8_41D1_B81C478D770B.url = media/audio_BC39D8D6_A8E2_7488_41C8_7808EF6E61B9_en.mp3
+audiores_BBDC36B6_A8AE_3C88_41E4_7B667DCF735A.url = media/audio_BCBF0D2C_A8A6_CD98_419F_ABC82AE1DFBF_en.mp3
+audiores_BD244E95_A8AE_CC88_41DE_0492E36E2A59.url = media/audio_BD425080_A8A2_7488_41CE_3EA7CD900ACF_en.mp3
+audiores_BEB39DF2_AD24_A0C9_41E4_9DF696A9C259.url = media/audio_BD9A288B_AD2C_EF5F_41DB_6284993A1F80_en.mp3
+
+### Audio Subtitles
+
+### Image
+imlevel_A851D1B7_B455_8D5F_41E2_20DFE6EF50F9.url = media/panorama_92459320_99A3_0FC6_41CF_00D2B4CD4A59_HS_2raowtt4_en.png
+imlevel_A433AFA0_B378_99F5_41E5_B11E2760EBB9.url = media/panorama_9245B63C_99A3_363E_41D7_59046EB23A62_HS_7xxb7tqr_en.png
+imlevel_A8564345_B455_8D33_41D2_1EC98CD1F171.url = media/panorama_9245B63C_99A3_363E_41D7_59046EB23A62_HS_nwqq7zv4_en.png
+imlevel_A84D3051_B455_8BD3_41BD_FE747613C349.url = media/panorama_924607F7_99A3_764A_41D9_A1116AFFFBD7_HS_kkqqg69o_en.png
+imlevel_AF96DE41_B455_B733_41C7_C652C5911F8C.url = media/panorama_924630FB_99A3_0A3A_41AB_E6636C902F9E_HS_ky1il5ke_en.png
+imlevel_A854D2C0_B455_8F31_41DB_8CE4F4B189BE.url = media/panorama_92464B3D_99A3_1E3E_41CE_77EE546D4CEE_HS_7z2rh56q_en.png
+imlevel_A8537226_B455_8F71_41AA_77F2AE8F2DFC.url = media/panorama_92466E3A_99A3_163A_41D7_265527BAAF67_HS_ym2cbil4_en.png
+imlevel_AFF5EEA9_B455_B773_41E0_7A1FAF5D1298.url = media/panorama_9246794A_99A3_3A5A_41D3_F96D9E3F04D6_HS_ngf7v5kr_en.png
+imlevel_A849CF85_B455_B533_41DA_4CCB0C968B76.url = media/panorama_927232FC_999D_0E3E_418E_1F08E74D24AD_HS_b4iqy65l_en.png
+imlevel_A84DA0C4_B455_8B31_41C7_2C41B983A875.url = media/panorama_92794941_999D_1A46_41D3_89C259430501_HS_r6zdagyr_en.png
+imlevel_B04A5561_A8AE_DD88_41E4_426D85EC796F.url = media/panorama_9279ADDF_999D_3A7A_41E1_34A477E3CCFD_HS_55g5ee5v_en.png
+imlevel_A84A9FEB_B455_B4F7_41CA_C2A244210931.url = media/panorama_9279ADDF_999D_3A7A_41E1_34A477E3CCFD_HS_id3qqdyv_en.png
+imlevel_A8FF1582_B455_9531_4175_04116877CCDC.url = media/panorama_927A2F64_999C_F64E_41D8_E919D38C5F7D_HS_nr4ywyxd_en.png
+imlevel_A85693B7_B455_8D5F_41C0_3217820FF3E0.url = media/panorama_927A2F64_999C_F64E_41D8_E919D38C5F7D_HS_q3xn0u84_en.png
+imlevel_A84F2145_B455_8D33_41D4_CE93BB6AADBE.url = media/panorama_927A3456_999D_0A4A_41C9_4E5F71CDBB31_HS_vahsbj1m_en.png
+imlevel_B42AA7CD_A553_84F4_41D3_F424778179A0.url = media/panorama_9419460E_999D_09DA_41E0_4021803543AB_HS_hrcl0yel_en.png
+imlevel_A8490F24_B455_B571_41D1_A66D2C2A5F88.url = media/panorama_9419460E_999D_09DA_41E0_4021803543AB_HS_rvke3lcn_en.png
+imlevel_A1C534BA_B2E8_EFD5_41E2_D72E47FD02EA.url = media/popup_A06667A1_B2F8_E9F7_41D9_24596CBD9F38_en_0_0.jpg
+imlevel_A1C5C4BA_B2E8_EFD5_41E4_00B69A92BA29.url = media/popup_A06667A1_B2F8_E9F7_41D9_24596CBD9F38_en_0_1.jpg
+imlevel_A1C5D4BB_B2E8_EFCB_41E6_209E97F8CA1C.url = media/popup_A06667A1_B2F8_E9F7_41D9_24596CBD9F38_en_0_2.jpg
+imlevel_A1C5F4BB_B2E8_EFCB_41D3_5D2CE1A09FEF.url = media/popup_A06667A1_B2F8_E9F7_41D9_24596CBD9F38_en_0_3.jpg
+imlevel_B42627B8_A553_849C_41C0_84F98652931E.url = media/popup_AA4C618C_A535_9D74_41CA_9CE8D638ABD7_en_0_0.jpg
+imlevel_B42057B8_A553_849C_41E1_6E640A405016.url = media/popup_AA4C618C_A535_9D74_41CA_9CE8D638ABD7_en_0_1.jpg
+imlevel_B42027B8_A553_849C_41C8_1DD10ED14C03.url = media/popup_AA4C618C_A535_9D74_41CA_9CE8D638ABD7_en_0_2.jpg
+imlevel_AADE762E_B328_6ACD_41E1_E5756F13C70C.url = media/popup_AA63C9B9_B329_99D7_41B5_452CFB7BEFF7_en_0_0.jpg
+imlevel_AAC1762E_B328_6ACD_41D4_B0A68AC0F7AF.url = media/popup_AA63C9B9_B329_99D7_41B5_452CFB7BEFF7_en_0_1.jpg
+imlevel_AADE862E_B328_6ACD_41E3_B02EF9A0E5C8.url = media/popup_AA63C9B9_B329_99D7_41B5_452CFB7BEFF7_en_0_2.jpg
+imlevel_AAD2CB37_B329_9ADB_41E5_AA1039C91148.url = media/popup_ABB9CD86_B318_B9BD_41E2_9196BDA37E73_en_0_0.jpg
+imlevel_AADCCB37_B329_9ADB_41D9_787373A4B6F8.url = media/popup_ABB9CD86_B318_B9BD_41E2_9196BDA37E73_en_0_1.jpg
+imlevel_AADCBB37_B329_9ADB_41B6_CB173F5CD1D8.url = media/popup_ABB9CD86_B318_B9BD_41E2_9196BDA37E73_en_0_2.jpg
+imlevel_AADCAB37_B329_9ADB_41B1_A85CB63CD6E8.url = media/popup_ABB9CD86_B318_B9BD_41E2_9196BDA37E73_en_0_3.jpg
+imlevel_B08309E2_A47A_379B_41E1_BC77AFE09DB5.url = media/popup_B0F3DE4B_A47A_2CA9_41C2_9AC9B4181C7E_en_0_0.jpg
+imlevel_B08329E2_A47A_379B_41E2_482DBA0D453D.url = media/popup_B0F3DE4B_A47A_2CA9_41C2_9AC9B4181C7E_en_0_1.jpg
+imlevel_B083D9E2_A47A_379B_41DB_4490BD7EBE22.url = media/popup_B0F3DE4B_A47A_2CA9_41C2_9AC9B4181C7E_en_0_2.jpg
+imlevel_B083C9E2_A47A_379B_41D2_EAF9A43838B7.url = media/popup_B0F3DE4B_A47A_2CA9_41C2_9AC9B4181C7E_en_0_3.jpg
+imlevel_B0F63ECB_A8EE_CC98_41DE_F253DF72BA0E.url = media/popup_B1D00FAF_A8E6_4C98_41DB_F5300814663C_en_0_0.jpg
+imlevel_B0F60ECB_A8EE_CC98_41D5_9C6CF95D4F6E.url = media/popup_B1D00FAF_A8E6_4C98_41DB_F5300814663C_en_0_1.jpg
+imlevel_B0F61ECB_A8EE_CC98_41CD_8C689995F4B0.url = media/popup_B1D00FAF_A8E6_4C98_41DB_F5300814663C_en_0_2.jpg
+imlevel_B669B6B8_A4A3_5658_41D5_CF507F774D7E.url = media/popup_B5D75D9F_A4A7_BA58_41D8_30744A901A10_en_0_0.jpg
+imlevel_B669C6B8_A4A3_5658_41DF_8B65DDB6BC55.url = media/popup_B5D75D9F_A4A7_BA58_41D8_30744A901A10_en_0_1.jpg
+imlevel_BBF05329_A8AE_3598_41D3_7EA941958B16.url = media/popup_BC9AD05F_A8A3_F3B8_41D4_E8DC090592CC_en_0_0.jpg
+imlevel_BBF1632A_A8AE_3598_41D0_29C6396C5333.url = media/popup_BC9AD05F_A8A3_F3B8_41D4_E8DC090592CC_en_0_1.jpg
+imlevel_BBF1732A_A8AE_3598_41E1_950C27B8F2E6.url = media/popup_BC9AD05F_A8A3_F3B8_41D4_E8DC090592CC_en_0_2.jpg
+imlevel_BBF1132A_A8AE_3598_41D6_3A75C92E559C.url = media/popup_BC9AD05F_A8A3_F3B8_41D4_E8DC090592CC_en_0_3.jpg
+
+### Popup Image
+
+### Title
+panorama_9245FC01_99A3_19C6_41E1_DC5955683A8A.label = 1.
+panorama_92464B3D_99A3_1E3E_41CE_77EE546D4CEE.label = 10.
+panorama_9245B63C_99A3_363E_41D7_59046EB23A62.label = 11.
+panorama_927A2F64_999C_F64E_41D8_E919D38C5F7D.label = 12.
+panorama_924630FB_99A3_0A3A_41AB_E6636C902F9E.label = 2.
+panorama_9246794A_99A3_3A5A_41D3_F96D9E3F04D6.label = 3.
+panorama_9419460E_999D_09DA_41E0_4021803543AB.label = 4.
+panorama_927232FC_999D_0E3E_418E_1F08E74D24AD.label = 5.
+panorama_9279ADDF_999D_3A7A_41E1_34A477E3CCFD.label = 6.
+panorama_924607F7_99A3_764A_41D9_A1116AFFFBD7.label = 6A.
+panorama_92794941_999D_1A46_41D3_89C259430501.label = 7.
+panorama_927A3456_999D_0A4A_41C9_4E5F71CDBB31.label = 8.
+panorama_92459320_99A3_0FC6_41CF_00D2B4CD4A59.label = 8A.
+panorama_92466E3A_99A3_163A_41D7_265527BAAF67.label = 9.
+album_AA7C0A65_B318_9B7F_41D9_F7C1D8113B74_0.label = Burnt Offerings Plac
+album_BECB3B86_A8A6_D488_41DB_8CAB6221F559_0.label = Cacao pods
+album_B75F0995_A45A_77B9_41C0_1B7B1F73F22E_0.label = Casa Del Cenote Plac
+album_BB32DC20_A8A2_7388_41B1_878731938072_0.label = Castillo windows
+album_BECD0590_A8A2_5C88_41DF_57D6C47D3969_0.label = Colorful Caribbean reef
+album_B1430F21_A8E2_4D88_41E4_DDE9BC42493F_0.label = Colorful Kukulkan
+album_A5CF8BC5_B379_99BF_41E2_BF26F44919B6_0.label = Exit gate
+album_B197CC1E_A8E7_D3B8_41B7_4DE0C63C23E0_0.label = Kukulkan horizontal
+photo_B1FFE7BC_A555_8494_41CF_9A719F3B2C6F.label = Palace placard cropped
+album_B86826B6_A8A1_DC88_41E2_B220C8BEDBBE_0.label = Palace question photo
+album_AA7C0A65_B318_9B7F_41D9_F7C1D8113B74.label = Photo Album Burnt Offerings Plac
+album_BECB3B86_A8A6_D488_41DB_8CAB6221F559.label = Photo Album Cacao pods
+album_B75F0995_A45A_77B9_41C0_1B7B1F73F22E.label = Photo Album Casa Del Cenote Plac
+album_BB32DC20_A8A2_7388_41B1_878731938072.label = Photo Album Castillo windows
+album_BECD0590_A8A2_5C88_41DF_57D6C47D3969.label = Photo Album Colorful Caribbean reef
+album_B1430F21_A8E2_4D88_41E4_DDE9BC42493F.label = Photo Album Colorful Kukulkan
+album_A5CF8BC5_B379_99BF_41E2_BF26F44919B6.label = Photo Album Exit gate
+album_B197CC1E_A8E7_D3B8_41B7_4DE0C63C23E0.label = Photo Album Kukulkan horizontal
+album_B86826B6_A8A1_DC88_41E2_B220C8BEDBBE.label = Photo Album Palace question photo
+album_A613960C_B318_AACD_41B0_F1831AEA6F43.label = Photo Album Tulum wall
+album_B5DA8F5A_A8A2_4DB8_41D0_5487AE8E1F98.label = Photo Album tulum-ghost-renta
+album_A613960C_B318_AACD_41B0_F1831AEA6F43_0.label = Tulum wall
+photo_B6304585_A4A1_4A28_41C2_FFE6CCF28EC1.label = Turtle popup question hotspot
+video_A60C7F2F_B328_9ACB_41DD_B7619988BDDC.label = tulum-drone-remix-v2
+album_B5DA8F5A_A8A2_4DB8_41D0_5487AE8E1F98_0.label = tulum-ghost-renta
+
+### Video
+videolevel_A6C910B1_B329_E7D7_41AE_BE2B04841A96.url = media/video_A60C7F2F_B328_9ACB_41DD_B7619988BDDC_en.mp4
+videolevel_A6C910B1_B329_E7D7_41AE_BE2B04841A96.posterURL = media/video_A60C7F2F_B328_9ACB_41DD_B7619988BDDC_poster_en.jpg
+
+### Video Subtitles
+
+## Popup
+
+### Body
+htmlText_B0201E19_A572_879C_41DE_F77D25289AB2.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:16px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+htmlText_B578BFFD_A4A1_B5D8_41AF_CF43C46DF41D.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Punctual and without fail, every year, between June and October, two different species of sea turtles come here to lay their eggs: the loggerhead turtle and the white turtle. After many years and after traveling thousands of kilometers, those turtles who survive to reproductive age, return to where they were born to spawn and thus repeat what has happened year after year, for centuries. Help us preserve nature and the archaeological heritage of this place. It depends on all of us to keep this cycle running its course.</SPAN></DIV></BODY></HTML></div>
+
+## Skin
+
+### Image
+Image_9201F505_8858_6F60_41C4_991AC27D2A18.url = skin/Image_9201F505_8858_6F60_41C4_991AC27D2A18_es.png
+Image_9201F505_8858_6F60_41C4_991AC27D2A18_mobile.url = skin/Image_9201F505_8858_6F60_41C4_991AC27D2A18_mobile_es.png
+Image_9577C839_8CEE_57F5_41D6_24C7EBBB012D.url = skin/Image_9577C839_8CEE_57F5_41D6_24C7EBBB012D_es.png
+Image_9577C839_8CEE_57F5_41D6_24C7EBBB012D_mobile.url = skin/Image_9577C839_8CEE_57F5_41D6_24C7EBBB012D_mobile_es.png
+Image_960262F3_8CD2_587E_41C9_41E646CC376F.url = skin/Image_960262F3_8CD2_587E_41C9_41E646CC376F_es.png
+Image_960262F3_8CD2_587E_41C9_41E646CC376F_mobile.url = skin/Image_960262F3_8CD2_587E_41C9_41E646CC376F_mobile_es.png
+Image_9647B979_8CF7_C868_4164_3CB79DEC02E2.url = skin/Image_9647B979_8CF7_C868_4164_3CB79DEC02E2_es.png
+Image_9647B979_8CF7_C868_4164_3CB79DEC02E2_mobile.url = skin/Image_9647B979_8CF7_C868_4164_3CB79DEC02E2_mobile_es.png
+Image_972D4D49_8CD2_49AD_41B2_3AA069111CA4.url = skin/Image_972D4D49_8CD2_49AD_41B2_3AA069111CA4_es.png
+Image_972D4D49_8CD2_49AD_41B2_3AA069111CA4_mobile.url = skin/Image_972D4D49_8CD2_49AD_41B2_3AA069111CA4_mobile_es.png
+Image_A27EB4CA_8829_EEE0_41DC_24E5391B51A7.url = skin/Image_A27EB4CA_8829_EEE0_41DC_24E5391B51A7_es.png
+Image_A27EB4CA_8829_EEE0_41DC_24E5391B51A7_mobile.url = skin/Image_A27EB4CA_8829_EEE0_41DC_24E5391B51A7_mobile_es.png
+Image_AAE68137_8D6D_5228_41B8_AF8B0DEF6059_mobile.url = skin/Image_AAE68137_8D6D_5228_41B8_AF8B0DEF6059_mobile_es.png
+Image_AAE95138_8D6D_5218_41D6_A94DD47E9F07_mobile.url = skin/Image_AAE95138_8D6D_5218_41D6_A94DD47E9F07_mobile_es.png
+Image_AAEA3139_8D6D_5218_41E1_94C46B12EE20_mobile.url = skin/Image_AAEA3139_8D6D_5218_41E1_94C46B12EE20_mobile_es.png
+Image_AAEAD13A_8D6D_5218_41DF_91D2FDAB372F_mobile.url = skin/Image_AAEAD13A_8D6D_5218_41DF_91D2FDAB372F_mobile_es.png
+Image_AAEB813A_8D6D_5218_41CD_8BD9120773C8_mobile.url = skin/Image_AAEB813A_8D6D_5218_41CD_8BD9120773C8_mobile_es.png
+Image_ABDF6BC3_8868_3AE0_41E0_2C47F7920858.url = skin/Image_ABDF6BC3_8868_3AE0_41E0_2C47F7920858_es.png
+Image_ABDF6BC3_8868_3AE0_41E0_2C47F7920858_mobile.url = skin/Image_ABDF6BC3_8868_3AE0_41E0_2C47F7920858_mobile_es.png
+Image_AD135ECA_8828_1AE1_41CF_89FAAA821840.url = skin/Image_AD135ECA_8828_1AE1_41CF_89FAAA821840_es.png
+Image_AD135ECA_8828_1AE1_41CF_89FAAA821840_mobile.url = skin/Image_AD135ECA_8828_1AE1_41CF_89FAAA821840_mobile_es.png
+Image_BB948E8D_8878_1D60_41D0_FCE7B943A8F6.url = skin/Image_BB948E8D_8878_1D60_41D0_FCE7B943A8F6_es.png
+Image_BB948E8D_8878_1D60_41D0_FCE7B943A8F6_mobile.url = skin/Image_BB948E8D_8878_1D60_41D0_FCE7B943A8F6_mobile_es.png
+
+### Multiline Text
+HTMLText_96CA04D3_8D7D_526B_41BD_91EEB28C05F3.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:110%;text-align:center;font-size:40px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>WELCOME TO</B></SPAN></SPAN></DIV><DIV STYLE="line-height:110%;text-align:center;font-size:40px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>LOREM IPSUM DOLOR</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:9px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#dc0080;font-size:30px;font-family:'Roboto Condensed';"><B>SIT AMET, CONSECTETUR ADIPISCING ELIT</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:16px;font-family:'Roboto Condensed';">Aenean ut vulputate odio. Proin cursus malesuada erat, a euismod libero commodo in. Integer et condimentum nisl, eu placerat tellus. Integer ut erat accumsan, interdum augue vel, dictum leo. Sed vitae fringilla augue. Vestibulum vel tortor lacinia, fringilla lacus eu, sodales tellus. Etiam imperdiet, erat a sagittis blandit, mi sapien convallis nisi, quis congue felis sapien eget eros. Nam faucibus quam sed pellentesque scelerisque.</SPAN></SPAN></DIV></div>
+HTMLText_96CA04D3_8D7D_526B_41BD_91EEB28C05F3_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:110%;text-align:center;font-size:26px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:26px;font-family:'Roboto Condensed';"><B>WELCOME TO</B></SPAN></SPAN></DIV><DIV STYLE="line-height:110%;text-align:center;font-size:26px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:26px;font-family:'Roboto Condensed';"><B>LOREM IPSUM DOLOR</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.5px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:8px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:20px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#dc0080;font-size:20px;font-family:'Roboto Condensed';"><B>SIT AMET, CONSECTETUR ADIPISCING ELIT</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:8px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:15px;font-family:'Roboto Condensed';">Aenean ut vulputate odio. Proin cursus malesuada erat, a euismod libero commodo in. Integer et condimentum nisl, eu placerat tellus. Integer ut erat accumsan, interdum augue vel, dictum leo. Sed vitae fringilla augue.</SPAN></SPAN></DIV></div>
+HTMLText_92CFAE9C_8858_1D60_41C9_E324625AE6F6.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:104%;text-align:left;font-size:13.999999999999998px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Roboto Condensed';"><I>Progress:</I></SPAN></SPAN></DIV><DIV STYLE="line-height:104%;text-align:left;font-size:32px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:32px;font-family:'Roboto Condensed';"><B><I>{{quiz.media.index}}/{{quiz.media.count}}</I></B></SPAN></SPAN></DIV></div>
+HTMLText_92CFAE9C_8858_1D60_41C9_E324625AE6F6_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:104%;text-align:left;font-size:10px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:10px;font-family:'Roboto Condensed';"><I>Progress:</I></SPAN></SPAN></DIV><DIV STYLE="line-height:104%;text-align:left;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B><I>{{quiz.media.index}}/{{quiz.media.count}}</I></B></SPAN></SPAN></DIV></div>
+HTMLText_BB955E8F_8878_1D60_41D9_32A0D6893DF3.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:50px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:50px;font-family:'Roboto Condensed';"><B>{{quiz.time.remaining}}</B></SPAN></SPAN></DIV></div>
+HTMLText_ABFF4E39_8868_1DA0_41DC_04123700372B.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:70px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:70px;font-family:'Roboto Condensed';"><B>{{quiz.score}}</B></SPAN></SPAN></DIV></div>
+HTMLText_972D1D4A_8CD2_49AF_41D3_FCE2DA12DA8B.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:70px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:70px;font-family:'Roboto Condensed';"><B>{{quiz.score}}</B></SPAN></SPAN></DIV></div>
+HTMLText_9647C979_8CF7_C868_41CE_6AB59C8FDB4F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:70px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:70px;font-family:'Roboto Condensed';"><B>{{quiz.score}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>/{{quiz.score.total}}</B></SPAN></SPAN></DIV></div>
+HTMLText_A27ED4CA_8829_EEE0_41D0_5A3C8BDB896B.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:70px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:70px;font-family:'Roboto Condensed';"><B>{{quiz.time.remaining}}</B></SPAN></SPAN></DIV></div>
+HTMLText_AD137ECA_8828_1AE1_41BE_930D2C50B633.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:79.99999999999999px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:80px;font-family:'Roboto Condensed';"><B>{{quiz.media.score}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';">/{{quiz.media.score.total}}</SPAN></SPAN></DIV></div>
+HTMLText_960372F9_8CD2_586A_41DD_2706562E03D4.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:80px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:80px;font-family:'Roboto Condensed';"><B>{{quiz.media.items.found}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';">/{{quiz.media.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_95784839_8CEE_57F5_41D1_544D0E553775.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:center;font-size:80px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:80px;font-family:'Roboto Condensed';"><B>{{quiz.media.items.found}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';">/{{quiz.media.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_960302F9_8CD2_586A_41DB_E7453047796F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>HAZARDS</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>In this media</I></SPAN></SPAN></DIV></div>
+HTMLText_9579383B_8CEE_57F5_41DE_C57E3301EA80.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>HAZARDS</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>In this media</I></SPAN></SPAN></DIV></div>
+HTMLText_AD132ECB_8828_1AE7_41DA_A33E5EF45477.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>SCENE</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_A27EE4CA_8829_EEE0_41E0_846B76B11FBD.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>TIME</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>Remaining</I></SPAN></SPAN></DIV></div>
+HTMLText_BB950E8F_8878_1D60_41D7_A059BE76629A.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>TIME</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>Remaining</I></SPAN></SPAN></DIV></div>
+HTMLText_9646097A_8CF7_C868_41DF_BBA842C50462.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>TOTAL</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_AC26AC4B_8858_7DE7_41A7_70EDE479A3C0.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>TOTAL</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_972DDD4A_8CD2_49AF_41DE_12ED71D04F24.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:24px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:24px;font-family:'Roboto Condensed';"><B>TOTAL</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_AAEBF13A_8D6D_5218_41D4_FCFE6F1829EC_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:25px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:25px;font-family:'Roboto Condensed';"><B>{{quiz.time.remaining}}</B></SPAN></SPAN></DIV></div>
+HTMLText_BB955E8F_8878_1D60_41D9_32A0D6893DF3_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:25px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:25px;font-family:'Roboto Condensed';"><B>{{quiz.time.remaining}}</B></SPAN></SPAN></DIV></div>
+HTMLText_ABFF4E39_8868_1DA0_41DC_04123700372B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:35px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:35px;font-family:'Roboto Condensed';"><B>{{quiz.score}}</B></SPAN></SPAN></DIV></div>
+HTMLText_972D1D4A_8CD2_49AF_41D3_FCE2DA12DA8B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:35px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:35px;font-family:'Roboto Condensed';"><B>{{quiz.score}}</B></SPAN></SPAN></DIV></div>
+HTMLText_9647C979_8CF7_C868_41CE_6AB59C8FDB4F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:35px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:35px;font-family:'Roboto Condensed';"><B>{{quiz.score}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:20px;font-family:'Roboto Condensed';"><B>/{{quiz.score.total}}</B></SPAN></SPAN></DIV></div>
+HTMLText_AAEB013A_8D6D_5218_41C5_75A7ED8405ED_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:35px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:35px;font-family:'Roboto Condensed';"><B>{{quiz.time.remaining}}</B></SPAN></SPAN></DIV></div>
+HTMLText_A27ED4CA_8829_EEE0_41D0_5A3C8BDB896B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:35px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:35px;font-family:'Roboto Condensed';"><B>{{quiz.time.remaining}}</B></SPAN></SPAN></DIV></div>
+HTMLText_AD137ECA_8828_1AE1_41BE_930D2C50B633_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:39.99999999999999px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>{{quiz.media.score}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:20px;font-family:'Roboto Condensed';">/{{quiz.media.score.total}}</SPAN></SPAN></DIV></div>
+HTMLText_AAEA7139_8D6D_5218_41D5_1D4CBAD93BF2_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:39.99999999999999px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>{{quiz.media.score}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:20px;font-family:'Roboto Condensed';">/{{quiz.media.score.total}}</SPAN></SPAN></DIV></div>
+HTMLText_960372F9_8CD2_586A_41DD_2706562E03D4_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:40px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>{{quiz.media.items.found}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:20px;font-family:'Roboto Condensed';">/{{quiz.media.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_95784839_8CEE_57F5_41D1_544D0E553775_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:40px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>{{quiz.media.items.found}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:20px;font-family:'Roboto Condensed';">/{{quiz.media.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_AAE6D137_8D6D_5228_41D0_BCFA7293CA22_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:40px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>{{quiz.media.items.found}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:20px;font-family:'Roboto Condensed';">/{{quiz.media.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_AAE9B138_8D6D_5218_41DA_7F397E2C313E_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);text-align:center;font-size:40px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:40px;font-family:'Roboto Condensed';"><B>{{quiz.media.items.found}}</B></SPAN><SPAN STYLE="color:#ffffff;font-size:20px;font-family:'Roboto Condensed';">/{{quiz.media.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_960302F9_8CD2_586A_41DB_E7453047796F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>HAZARDS</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>In this media</I></SPAN></SPAN></DIV></div>
+HTMLText_9579383B_8CEE_57F5_41DE_C57E3301EA80_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>HAZARDS</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>In this media</I></SPAN></SPAN></DIV></div>
+HTMLText_AAE9E138_8D6D_5218_41D1_92B8077D43BC_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>HAZARDS</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>In this media</I></SPAN></SPAN></DIV></div>
+HTMLText_AAE7A137_8D6D_5228_41D7_5948EEFD0C7A_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>HAZARDS</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>In this media</I></SPAN></SPAN></DIV></div>
+HTMLText_AD132ECB_8828_1AE7_41DA_A33E5EF45477_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>SCENE</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_AAEA5139_8D6D_5218_41C7_69F0501259D2_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>SCENE</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_A27EE4CA_8829_EEE0_41E0_846B76B11FBD_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>TIME</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Remaining</I></SPAN></SPAN></DIV></div>
+HTMLText_AAEBD13B_8D6D_5218_41A2_04BC8F33082F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>TIME</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Remaining</I></SPAN></SPAN></DIV></div>
+HTMLText_BB950E8F_8878_1D60_41D7_A059BE76629A_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>TIME</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Remaining</I></SPAN></SPAN></DIV></div>
+HTMLText_AAEB613A_8D6D_5218_418D_4B55C336111C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>TIME</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Remaining</I></SPAN></SPAN></DIV></div>
+HTMLText_AC26AC4B_8858_7DE7_41A7_70EDE479A3C0_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>TOTAL</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_972DDD4A_8CD2_49AF_41DE_12ED71D04F24_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>TOTAL</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_9646097A_8CF7_C868_41DF_BBA842C50462_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;font-family:'Roboto Condensed';"><B>TOTAL</B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 5px rgba(0,0,0,0.6);line-height:170%;text-align:right;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:9px;font-family:'Roboto Condensed';"><I>Score</I></SPAN></SPAN></DIV></div>
+HTMLText_415A0F9B_53BF_C538_41C3_9A72013C4455_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:3.1099999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.11vmin;font-family:'Bebas Neue Bold';">Progress:</SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:6.889999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:6.89vmin;font-family:'Montserrat Semi Bold';">{{quiz.media.index}}/{{quiz.media.count}}</SPAN></SPAN></DIV></div>
+HTMLText_415A7F9A_53BF_C538_41D1_75D1EFE529C9_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:4vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#e7392b;font-size:4vmin;font-family:'Bebas Neue Bold';">Scene Score:</SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:6.889999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:6.89vmin;font-family:'Montserrat Semi Bold';">{{quiz.media.score}}/{{quiz.media.score.total}}</SPAN></SPAN></DIV></div>
+HTMLText_4159AF9A_53BF_C538_41CC_AFFA2843D099_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:4vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#e7392b;font-size:4vmin;font-family:'Bebas Neue Bold';">hidden Items:</SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:6.889999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:6.89vmin;font-family:'Montserrat Semi Bold';">{{quiz.media.items.found}}/{{quiz.media.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_415A4F9B_53BF_C538_41BF_0540719D6648_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:2.2899999999999983vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.29vmin;font-family:'Montserrat Light';">Elapsed:</SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:left;font-size:5.160000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.16vmin;font-family:'Montserrat Semi Bold';">{{quiz.time.elapsed}}</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:5.16vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:2.07vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_4160CF89_53BF_C518_41D4_0A362CCAC92D_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:right;font-size:2.84vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#e7392b;font-size:2.84vmin;font-family:'Bebas Neue Bold';">Total Hidden Items:</SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:right;font-size:5.160000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.16vmin;font-family:'Montserrat Semi Bold';">{{quiz.items.found}}/{{quiz.item.count}}</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:5.16vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:2.07vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_41599F9A_53BF_C538_41CC_C3E8A0D18A12_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:right;font-size:4vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#e7392b;font-size:4vmin;font-family:'Bebas Neue Bold';">TOTAL SCORE:</SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:right;font-size:6.889999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:6.89vmin;font-family:'Montserrat Semi Bold';">{{quiz.score}}/{{quiz.score.total}}</SPAN></SPAN></DIV></div>
+HTMLText_415A3F9B_53BF_C538_41A4_CACEA21E9951_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:right;font-size:4vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#e7392b;font-size:4vmin;font-family:'Bebas Neue Bold';">Time:</SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6.4px rgba(0,0,0,0.75);text-align:right;font-size:6.889999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:6.89vmin;font-family:'Montserrat Semi Bold';">{{quiz.time.remaining}}</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Tulum Ruins
